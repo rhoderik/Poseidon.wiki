@@ -7,4 +7,4 @@ At the [root](https://github.com/ChinaQMTECH/EP4CGX150DF27_CORE_BOARD.git) of th
 Then you have the [Software](https://github.com/ChinaQMTECH/EP4CGX150DF27_CORE_BOARD/tree/main/Software) page where they put a pair of example projects. At the [Hardware](https://github.com/ChinaQMTECH/EP4CGX150DF27_CORE_BOARD/tree/main/Hardware) page they have the schematichs for this board.
 
 For developing with this board with the Poseidon carrier, you don't need anything else but is recommended that you have a Altera Usb Blaster II or any clone (they can be found at AliExpress for cheap).
-Once you have the Quartus II installed (any version equal or above 17.1 will work) and have followed the manual for creating a new project, I recommend you to start with [hdlbits](https://hdlbits.01xz.net/wiki/Main_Page) exercises to learn about Verilog languaje.
+Once you have the Quartus II installed (master rampa recommends to use the latest version) and have followed the manual for creating a new project, I recommend you to start with [hdlbits](https://hdlbits.01xz.net/wiki/Main_Page) exercises to learn about Verilog languaje.
